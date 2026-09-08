@@ -1,6 +1,8 @@
 # DIKWP-TRACE82 v3.0.0
 
-**Power-Realist Origin, Use, Attribution, Value Return & Consequence Continuity System**
+Created by Yucong Duan (段玉聪).
+
+Power-Realist Origin, Use, Attribution, Value Return & Consequence Continuity System
 
 TRACE82 separates observable use (U), evidence (S), eight power dimensions (PWR8), attribution/authorization, value return (R), and consequence continuity (C). A responsibility gap cannot erase an explicit use fact; an explicit use fact cannot automatically establish infringement.
 
